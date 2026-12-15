@@ -1,14 +1,14 @@
-<!-- health result=success version=0.3.7 checked=2026-12-15T19:00:48.681Z -->
+<!-- health result=success version=0.3.7 checked=2026-12-15T19:30:32.655Z -->
 # Release health
 
-**Passing** — last checked 2026-12-15 19:00 UTC on release 0.3.7.
+**Passing** — last checked 2026-12-15 19:30 UTC on release 0.3.7.
 
 | | |
 |---|---|
 | Result | ✅ Passing |
 | Release | 0.3.7 |
-| Last check | 2026-12-15 19:00 UTC |
-| Workflow run | [Actions](https://github.com/Therealwh/gruzly/actions/runs/49621849450) |
+| Last check | 2026-12-15 19:30 UTC |
+| Workflow run | [Actions](https://github.com/Therealwh/gruzly/actions/runs/49628015138) |
 
 Checked every hour by [Health](https://github.com/Therealwh/gruzly/actions/workflows/health.yml):
 the latest release is published, carries every expected asset, serves a signed `latest.json` for all platforms, answers on the updater endpoint, and the Windows installer downloads.
